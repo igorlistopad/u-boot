@@ -254,6 +254,19 @@ config TARGET_KOSAGI_NOVENA
 	select SUPPORT_SPL
 	imply CMD_DM
 
+config TARGET_LUMI_LM16_IGW
+	bool "Lumi Gateway LM16-IGW"
+	depends on MX6ULL
+	select BOARD_LATE_INIT
+	select DM
+	select DM_GPIO
+	select DM_SERIAL
+	select DM_THERMAL
+	imply CMD_DM
+	help
+	  Support the Lumi Gateway LM16-IGW based on the NXP i.MX6ULL
+	  with 256 MiB of DDR3L SDRAM and 256 MiB of NAND flash.
+
 config TARGET_MCCMON6
 	bool "mccmon6"
 	depends on MX6QDL
@@ -733,6 +746,7 @@ source "board/softing/vining_2000/Kconfig"
 source "board/liebherr/display5/Kconfig"
 source "board/liebherr/mccmon6/Kconfig"
 source "board/logicpd/imx6/Kconfig"
+source "board/lumi/lm16-igw/Kconfig"
 source "board/sielaff/imx6dl-sielaff/Kconfig"
 source "board/solidrun/mx6cuboxi/Kconfig"
 source "board/somlabs/visionsom-6ull/Kconfig"

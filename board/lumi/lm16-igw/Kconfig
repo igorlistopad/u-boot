@@ -1,0 +1,15 @@
+if TARGET_LUMI_LM16_IGW
+
+config SYS_BOARD
+	default "lm16-igw"
+
+config SYS_VENDOR
+	default "lumi"
+
+config SYS_CONFIG_NAME
+	default "lumi-lm16-igw"
+
+config IMX_CONFIG
+	default "board/lumi/lm16-igw/imximage.cfg"
+
+endif

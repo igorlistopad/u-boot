@@ -1,0 +1,34 @@
+// SPDX-License-Identifier: (GPL-2.0+ OR MIT)
+
+&{/leds} {
+	led-0 {
+		u-boot,default-brightness = <16>;
+	};
+
+	led-1 {
+		u-boot,default-brightness = <16>;
+	};
+
+	led-2 {
+		u-boot,default-brightness = <16>;
+	};
+};
+
+&pinctrl_uart1 {
+	bootph-all;
+};
+
+&pwm1 {
+	clocks = <&clks IMX6UL_CLK_PERCLK>,
+		 <&clks IMX6UL_CLK_PERCLK>;
+};
+
+&pwm2 {
+	clocks = <&clks IMX6UL_CLK_PERCLK>,
+		 <&clks IMX6UL_CLK_PERCLK>;
+};
+
+&pwm3 {
+	clocks = <&clks IMX6UL_CLK_PERCLK>,
+		 <&clks IMX6UL_CLK_PERCLK>;
+};

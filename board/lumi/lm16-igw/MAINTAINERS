@@ -1,0 +1,8 @@
+Lumi Gateway LM16-IGW
+M:	Igor Listopad <dev@listopad.email>
+S:	Maintained
+F:	arch/arm/dts/imx6ull-lumi-lm16-igw-u-boot.dtsi
+F:	arch/arm/dts/imx6ull-lumi-lm16-igw.dts
+F:	board/lumi/lm16-igw/
+F:	configs/lumi_lm16_igw_defconfig
+F:	include/configs/lumi-lm16-igw.h
